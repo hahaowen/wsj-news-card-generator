@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Tailwind v4 自定义主题配置 */
+@theme {
+  /* WSJ 风格颜色 */
+  --color-wsj-dark: #1a1a1a;
+  --color-wsj-gray: #333333;
+  --color-wsj-light-gray: #666666;
+  --color-wsj-gold: #c4a052;
+  --color-wsj-gold-light: #d4b978;
+  --color-wsj-gold-dark: #a68b3d;
+  --color-wsj-paper: #f5f5f0;
+  --color-wsj-cream: #faf8f5;
+
+  /* 衬线字体 */
+  --font-serif: 'Playfair Display', 'Merriweather', 'Georgia', serif;
+  --font-serif-alt: 'Merriweather', 'Playfair Display', serif;
+
+  /* 扩展阴影 */
+  --shadow-wsj: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-wsj-md: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-wsj-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* 全局样式 */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-serif);
+  background-color: var(--color-wsj-paper);
+  color: var(--color-wsj-gray);
+}
+
+#root {
+  min-height: 100vh;
+}
