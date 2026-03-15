@@ -175,7 +175,7 @@ function NewsCardEditor() {
         </div>
       </div>
 
-      <div className="flex flex-col lg:flex-row gap-4 lg:gap-8 p-2 lg:p-8 flex-1 h-[calc(100vh-180px)] lg:h-auto">
+      <div className="flex flex-col lg:flex-row gap-4 lg:gap-8 p-2 lg:p-8 flex-1">
         {/* 左侧：表单编辑区域 */}
         <div className="w-full lg:w-[400px] flex-shrink-0">
           <div className="bg-white rounded shadow-sm p-4 md:p-6">
@@ -333,15 +333,15 @@ function NewsCardEditor() {
         </div>
 
         {/* 右侧：实时预览区域 */}
-        <div className="flex-1 overflow-auto min-h-[300px] lg:min-h-0">
+        <div className="flex-1 overflow-auto">
           <div className="mb-4">
             <h3 className="text-sm font-bold text-[#333333] uppercase tracking-wider">
               实时预览
             </h3>
           </div>
 
-          {/* 预览卡片 - 原始尺寸显示 */}
-          <div className="bg-gray-100 p-2 md:p-8 rounded flex justify-center overflow-auto">
+          {/* 预览卡片 - 支持横向滚动 */}
+          <div className="bg-gray-100 p-2 md:p-8 rounded flex justify-start overflow-x-auto">
             <NewsCard {...formData} />
           </div>
         </div>
